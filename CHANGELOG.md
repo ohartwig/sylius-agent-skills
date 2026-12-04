@@ -1,3 +1,9 @@
+## [1.1.47](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/compare/v1.1.46...v1.1.47) (2026-12-04)
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/extension-installer to ^1.4.4 ([ae4a0a7](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/commit/ae4a0a74fecccbf0f75a35e8c09b3e6b642dc867))
+
 ## [1.1.46](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/compare/v1.1.45...v1.1.46) (2026-12-04)
 
 ### :repeat: Chores
