@@ -1,3 +1,9 @@
+## [1.1.46](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/compare/v1.1.45...v1.1.46) (2026-12-04)
+
+### :repeat: Chores
+
+* **deps:** allow PHPUnit 13 beside 11.5 ([142b280](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/commit/142b280c5962a1d984b1b77607cf80aef59e0265))
+
 ## [1.1.45](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/compare/v1.1.44...v1.1.45) (2026-11-20)
 
 ### :repeat: Chores
