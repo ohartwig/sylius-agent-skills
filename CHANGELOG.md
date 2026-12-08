@@ -1,3 +1,9 @@
+## [1.1.49](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/compare/v1.1.48...v1.1.49) (2026-12-08)
+
+### :bug: Fixes
+
+* start generated SKILL.md with the required YAML frontmatter ([24fd7bb](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/commit/24fd7bbca331a53e4a732e71156b50926576e701))
+
 ## [1.1.48](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/compare/v1.1.47...v1.1.48) (2026-12-05)
 
 ### :repeat: Chores
