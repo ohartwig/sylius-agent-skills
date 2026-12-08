@@ -73,6 +73,32 @@ final class AgentSkillsControllerTest extends TestCase
         self::assertStringContainsString('/auth.md', (string) $response->getContent());
     }
 
+    public function testDocumentStartsWithAgentSkillsFrontmatter(): void
+    {
+        $content = (string) $this->controller()->document('product-search', new Request())->getContent();
+
+        self::assertStringStartsWith(
+            "---\nname: product-search\ndescription: \"Search the catalogue by keyword.\"\n---\n",
+            $content,
+        );
+    }
+
+    public function testFrontmatterDescriptionIsOneLineAndCapped(): void
+    {
+        $skill = new AgentSkill(
+            id: 'long-one',
+            name: 'Long',
+            description: "First line\nsecond \"quoted\" line ".str_repeat('x', 2000),
+        );
+        $content = (new SkillDocumentRenderer())->render($skill, $this->context());
+
+        self::assertSame(1, preg_match('/\A---\nname: long-one\ndescription: (".*")\n---\n/', $content, $m));
+        $description = json_decode($m[1], true, 512, \JSON_THROW_ON_ERROR);
+        self::assertSame(1024, mb_strlen($description));
+        self::assertStringNotContainsString("\n", $description);
+        self::assertStringStartsWith('First line second "quoted" line', $description);
+    }
+
     public function testUnknownSkillIs404(): void
     {
         $this->expectException(NotFoundHttpException::class);
