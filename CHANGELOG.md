@@ -1,3 +1,13 @@
+## [1.1.50](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/compare/v1.1.49...v1.1.50) (2026-12-23)
+
+### :repeat: Continuous Integrations
+
+* GitHub token for the mirror from OpenBao ([1488718](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/commit/1488718ed56d564ef21e930c75a0485b41a11d4c))
+
+### :repeat: Chores
+
+* **deps:** update dependency phpstan/phpstan to ^2.4.1 ([97dc3da](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/commit/97dc3daef4a28a2416defb6b47248362fe5cb420))
+
 ## [1.1.49](https://git.ole-hartwig.eu/ai-ready-platform/platform/sylius-agent-skills/compare/v1.1.48...v1.1.49) (2026-12-08)
 
 ### :bug: Fixes
